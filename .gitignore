@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# scraper checkpoint/backup artifacts that shouldn't be tracked
+*.v1_backup.csv
+*.tmp
+queue_counts_history.csv
+
+# personal application PDF guides/forms -- not part of the tooling
+*.pdf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Claude Code local project state (not part of the project itself)
+.claude/
