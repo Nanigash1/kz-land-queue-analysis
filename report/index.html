@@ -198,6 +198,15 @@
   .card ul.meta li { font-family: ui-sans-serif, sans-serif; font-size: 13px; display: flex; justify-content: space-between; gap: 10px; border-top: 1px dashed var(--line); padding-top: 7px; }
   .card ul.meta li span:first-child { color: var(--muted); }
   .card ul.meta li span:last-child { font-weight: 700; text-align: right; }
+  .card-link {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-family: ui-sans-serif, sans-serif; font-size: 12.5px; font-weight: 700;
+    color: var(--accent-ink); text-decoration: none;
+  }
+  .card-link:hover { text-decoration: underline; }
+  .card-link .arrow { transition: transform .12s ease; }
+  .card-link:hover .arrow { transform: translateX(3px); }
 
   /* ---------- badges ---------- */
   .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; letter-spacing: .01em; }
@@ -468,6 +477,7 @@
           <li><span>Право</span><span>аренда 3 г. → собственность</span></li>
           <li><span>Подача</span><span>egov.kz, ЭЦП</span></li>
         </ul>
+        <a class="card-link" href="https://egov.kz/cms/ru/services/land_relations/pass625-11_msh" target="_blank" rel="noopener">Подать заявление на egov.kz <span class="arrow">→</span></a>
       </div>
       <div class="card">
         <div class="tag">ЛПХ</div>
@@ -479,6 +489,7 @@
           <li><span>Право</span><span>аренда 3–5 л. → собственность</span></li>
           <li><span>Подача</span><span>elicense.kz, 12 раб. дней</span></li>
         </ul>
+        <a class="card-link" href="https://egov.kz/cms/ru/services/approval_documents/625-2_msh" target="_blank" rel="noopener">Подать заявление (egov.kz/elicense.kz) <span class="arrow">→</span></a>
       </div>
       <div class="card">
         <div class="tag">Дача</div>
@@ -490,6 +501,7 @@
           <li><span>Право</span><span>сразу собственность</span></li>
           <li><span>Подача</span><span>egov.kz, 6 шагов</span></li>
         </ul>
+        <a class="card-link" href="https://egov.kz/cms/ru/services/land_relations/passcom06_msh" target="_blank" rel="noopener">Подать заявление на egov.kz <span class="arrow">→</span></a>
       </div>
       <div class="card">
         <div class="tag">Огородничество</div>
@@ -501,8 +513,10 @@
           <li><span>Право</span><span>аренда 5 лет, без собств.</span></li>
           <li><span>Подача</span><span>egov.kz / акимат</span></li>
         </ul>
+        <a class="card-link" href="https://egov.kz/cms/ru/services/approval_documents/625-2_msh" target="_blank" rel="noopener">Подать заявление (egov.kz/elicense.kz) <span class="arrow">→</span></a>
       </div>
     </div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:14px;">Ссылки — на официальные страницы услуг портала «Электронное правительство РК» (проверено; ЛПХ и огородничество оформляются через одну и ту же услугу «Приобретение прав на земельные участки… не требующее торгов» — конкретная цель указывается в самом заявлении). Нужен ЭЦП (NCALayer) для входа и подписания.</p>
 
     <div class="card-grid cols-2" style="margin-top:16px;">
       <div class="callout accent">
